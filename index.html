@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora MD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div id="expresion" class="expresion"></div>
+
+        <div class="display">
+            <input type="text" id="resultado" value="0" readonly>
+        </div>
+
+        <div class="botones">
+
+            <button class="operador" onclick="limpiar()">c</button>
+            <button class="operador" onclick="borrar()">←</button>
+            <button class="operador" onclick="porcentaje()">%</button>
+            <button class="operador" onclick="manejarOperador('÷')">÷</button>
+
+            <button class="numero" onclick="manejarNumero('7')">7</button>
+            <button class="numero" onclick="manejarNumero('8')">8</button>
+            <button class="numero" onclick="manejarNumero('9')">9</button>
+            <button class="operador" onclick="manejarOperador('×')">×</button>
+
+            <button class="numero" onclick="manejarNumero('4')">4</button>
+            <button class="numero" onclick="manejarNumero('5')">5</button>
+            <button class="numero" onclick="manejarNumero('6')">6</button>
+            <button class="operador" onclick="manejarOperador('-')">-</button>
+
+            <button class="numero" onclick="manejarNumero('1')">1</button>
+            <button class="numero" onclick="manejarNumero('2')">2</button>
+            <button class="numero" onclick="manejarNumero('3')">3</button>
+            <button class="operador" onclick="manejarOperador('+')">+</button>
+
+            <button class="numero" onclick="manejarNumero('0')">0</button>
+            <button class="numero" onclick="manejarNumero('.')">.</button>
+            <button class="operador igual" onclick="calcular()">=</button>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
